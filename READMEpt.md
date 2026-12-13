@@ -43,7 +43,7 @@ Sou uma desenvolvedora apaixonada localizada em **São Paulo, Brasil**, atualmen
 
 ### ⏱️ Atividade de Código
 
-![Linguagens WakaTime](https://wakatime.com/share/@gardenia1406/a6bbf62c-6e67-4a7d-a0f0-255ef9cc06f4.svg)
+![Linguagens WakaTime](https://wakatime.com/share/@gardenia1406/de4dedd3-ac3e-4c20-ba21-d310a3637b57.svg)
 
 ---
 
