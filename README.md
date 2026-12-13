@@ -43,7 +43,7 @@ I am a passionate developer based in **São Paulo, Brazil**, currently focusing 
 
 ### ⏱️ Coding Activity
 
-<figure><embed src="https://wakatime.com/share/@gardenia1406/8e84252c-1d60-4bd8-845e-3ebe24f5cdaa.svg"></embed></figure>
+![Linguagens WakaTime](https://wakatime.com/share/@gardenia1406/de4dedd3-ac3e-4c20-ba21-d310a3637b57.svg)
 ---
 
 ### 👾 Contribution Graph
